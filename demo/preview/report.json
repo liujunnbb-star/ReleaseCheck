@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "repo": "repo",
+    "target_version": "0.2.0",
+    "files_scanned": 5,
+    "version_sources": 2,
+    "workflows": 0,
+    "errors": 5,
+    "warnings": 3,
+    "infos": 0
+  },
+  "versions": [
+    {
+      "path": "pyproject.toml",
+      "version": "0.2.0"
+    },
+    {
+      "path": "synth_tool/__init__.py",
+      "version": "0.1.9"
+    }
+  ],
+  "changelog_versions": [
+    "0.1.0"
+  ],
+  "issues": [
+    {
+      "severity": "ERROR",
+      "code": "SENSITIVE_OR_JUNK_FILE",
+      "path": ".env",
+      "message": "file '.env' should not be committed in a public release",
+      "hint": "Remove from git and add to .gitignore."
+    },
+    {
+      "severity": "ERROR",
+      "code": "CHANGELOG_MISSING_VERSION",
+      "path": "CHANGELOG.md",
+      "message": "CHANGELOG.md has no section for version '0.2.0'",
+      "hint": "Add a '## [0.2.0]' entry summarizing release changes."
+    },
+    {
+      "severity": "ERROR",
+      "code": "MISSING_LICENSE",
+      "path": "LICENSE",
+      "message": "missing LICENSE file",
+      "hint": "Add an OSI-approved license (e.g. MIT)."
+    },
+    {
+      "severity": "ERROR",
+      "code": "TARGET_VERSION_MISMATCH",
+      "path": "synth_tool/__init__.py",
+      "message": "synth_tool/__init__.py declares version '0.1.9', expected '0.2.0'",
+      "hint": "Bump synth_tool/__init__.py to '0.2.0' before tagging v0.2.0."
+    },
+    {
+      "severity": "ERROR",
+      "code": "VERSION_MISMATCH",
+      "path": "version",
+      "message": "conflicting versions declared across files: pyproject.toml=0.2.0, synth_tool/__init__.py=0.1.9",
+      "hint": "Align version strings across pyproject.toml, package.json, and __init__.py."
+    },
+    {
+      "severity": "WARN",
+      "code": "MISSING_CI_WORKFLOW",
+      "path": ".github/workflows",
+      "message": "no GitHub Actions workflow found",
+      "hint": "Add CI tests to verify releases automatically."
+    },
+    {
+      "severity": "WARN",
+      "code": "MISSING_GITIGNORE",
+      "path": ".gitignore",
+      "message": "missing .gitignore",
+      "hint": "Add .gitignore to keep build/cache artifacts out of git."
+    },
+    {
+      "severity": "WARN",
+      "code": "CHANGELOG_PLACEHOLDER",
+      "path": "CHANGELOG.md",
+      "message": "CHANGELOG.md contains unfinished draft placeholder markers",
+      "hint": "Complete all release note entries before publishing."
+    }
+  ]
+}

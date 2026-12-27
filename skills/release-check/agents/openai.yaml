@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReleaseCheck"
+  short_description: "Audit version sync, changelog entries, licenses, and large files before release"
+  default_prompt: "Use $release-check to audit this repository for version consistency, changelog coverage, hygiene files, and oversized binaries before tagging a release."

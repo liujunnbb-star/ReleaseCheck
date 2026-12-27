@@ -1,0 +1,9 @@
+severity,code,path,message,hint
+ERROR,SENSITIVE_OR_JUNK_FILE,.env,file '.env' should not be committed in a public release,Remove from git and add to .gitignore.
+ERROR,CHANGELOG_MISSING_VERSION,CHANGELOG.md,CHANGELOG.md has no section for version '0.2.0',Add a '## [0.2.0]' entry summarizing release changes.
+ERROR,MISSING_LICENSE,LICENSE,missing LICENSE file,Add an OSI-approved license (e.g. MIT).
+ERROR,TARGET_VERSION_MISMATCH,synth_tool/__init__.py,"synth_tool/__init__.py declares version '0.1.9', expected '0.2.0'",Bump synth_tool/__init__.py to '0.2.0' before tagging v0.2.0.
+ERROR,VERSION_MISMATCH,version,"conflicting versions declared across files: pyproject.toml=0.2.0, synth_tool/__init__.py=0.1.9","Align version strings across pyproject.toml, package.json, and __init__.py."
+WARN,MISSING_CI_WORKFLOW,.github/workflows,no GitHub Actions workflow found,Add CI tests to verify releases automatically.
+WARN,MISSING_GITIGNORE,.gitignore,missing .gitignore,Add .gitignore to keep build/cache artifacts out of git.
+WARN,CHANGELOG_PLACEHOLDER,CHANGELOG.md,CHANGELOG.md contains unfinished draft placeholder markers,Complete all release note entries before publishing.
